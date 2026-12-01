@@ -1,12 +1,12 @@
-# Diffusion-Based Image Inpainting
+# Background Generation
 
 **2024 Capstone Design Project · Yonsei University, School of Electrical and Electronic Engineering**
 
-How can a diffusion model replace a background while preserving the original foreground object? This project takes an input image and a text prompt and generates a new background around the selected object. It combines object segmentation, edge conditioning, and latent blending to preserve the object's shape and texture as the background changes.
+This project uses diffusion to generate a new background from a text prompt while preserving the foreground object in the input image. It combines object segmentation, edge conditioning, and latent blending to preserve the object's shape and texture as the background changes.
 
 The project received the **Most Popular Award** at the 2024 EE-Festival Capstone Design Session.
 
-[Final report (PDF)](Image-Inpainting-Capstone-Final-Report.pdf) · [Award certificate (PDF)](EE-Festival-2024-Most-Popular-Award.pdf)
+[Final report (PDF)](Background-Generation-Capstone-Final-Report.pdf) · [Award certificate (PDF)](EE-Festival-2024-Most-Popular-Award.pdf)
 
 ## Approach
 
